@@ -23,7 +23,6 @@
             scroll-behavior: smooth;
         }
 
-        /* Navigation */
         nav {
             display: flex;
             justify-content: space-between;
@@ -43,7 +42,6 @@
         nav ul { display: flex; list-style: none; gap: 15px; margin: 0; padding: 0; }
         nav a { text-decoration: none; color: var(--dark); font-weight: 500; font-size: 0.9rem; }
 
-        /* Hero Section */
         .hero {
             text-align: center;
             padding: 80px 20px;
@@ -71,7 +69,6 @@
             font-size: 0.8rem;
         }
 
-        /* Grille de Produits */
         .container { max-width: 1100px; margin: auto; padding: 20px; }
         h2 { border-left: 5px solid var(--main-green); padding-left: 15px; margin-top: 40px; font-size: 1.4rem; }
 
@@ -121,19 +118,16 @@
 
         .payment-info { margin-top: 15px; font-size: 0.9rem; opacity: 0.8; }
 
-        /* --- ADAPTATION MOBILE (TÉLÉPHONE) --- */
         @media (max-width: 768px) {
             nav { padding: 0.5rem 3%; }
             .logo-img { height: 35px; }
             .logo { font-size: 1rem; }
             nav ul { gap: 10px; }
             nav a { font-size: 0.75rem; }
-            
             .hero { padding: 50px 15px; }
             .hero h1 { font-size: 1.5rem; }
-            
             .product-grid {
-                grid-template-columns: repeat(2, 1fr); /* 2 produits par ligne sur mobile */
+                grid-template-columns: repeat(2, 1fr);
                 gap: 10px;
             }
             .container { padding: 10px; }
@@ -175,25 +169,25 @@
                 <img src="spray.jpeg" alt="Spray">
                 <h3>Spray Capillaire</h3>
                 <div class="price">5$</div>
-                <button class="btn-whatsapp" onclick="commander('Spray Capillaire', '15$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Spray Capillaire', '5$')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="baume.jpeg" alt="Baume">
                 <h3>Baume Anti-pelliculaire</h3>
                 <div class="price">3$</div>
-                <button class="btn-whatsapp" onclick="commander('Baume Anti-pelliculaire', '12$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Baume Anti-pelliculaire', '3$')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="elixir.jpeg" alt="Elixir">
                 <h3>Elixir Pousse</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Elixir Pousse', '20$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Elixir Pousse', 'Prix à préciser')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="champoo.jpeg" alt="Champoo">
                 <h3>Champoo</h3>
                 <div class="price">5$</div>
-                <button class="btn-whatsapp" onclick="commander('Champoo', '20$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Champoo', '5$')">WhatsApp</button>
             </div>
         </div>
 
@@ -203,25 +197,25 @@
                 <img src="lotion-homme.png" alt="Lotion">
                 <h3>Lotion Homme</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Lotion Homme', '18$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Lotion Homme', 'Prix à préciser')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="lotion-femme.jpeg" alt="Lotion">
                 <h3>Lotion Femme</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Lotion Femme', '18$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Lotion Femme', 'Prix à préciser')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="lotion-enfant.jpeg" alt="Lotion">
                 <h3>Lotion Enfant</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Lotion Enfant', '18$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Lotion Enfant', 'Prix à préciser')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="savon.png" alt="Savon">
                 <h3>Savon en Cube</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Savon en Cube', '5$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Savon en Cube', 'Prix à préciser')">WhatsApp</button>
             </div>
         </div>
 
@@ -231,13 +225,13 @@
                 <img src="lacoste.jpeg" alt="Polo">
                 <h3>Polo Lacoste Kyria</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Polo Lacoste Kyria', '25$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Polo Lacoste Kyria', 'Prix à préciser')">WhatsApp</button>
             </div>
             <div class="card">
                 <img src="casquette.png" alt="Casquette">
                 <h3>Casquette Kyria</h3>
                 <div class="price">BIENTOT DISPONIBLE</div>
-                <button class="btn-whatsapp" onclick="commander('Casquette Kyria', '12$')">WhatsApp</button>
+                <button class="btn-whatsapp" onclick="commander('Casquette Kyria', 'Prix à préciser')">WhatsApp</button>
             </div>
         </div>
 
